@@ -106,7 +106,7 @@ VITE_SUPABASE_PROJECT_ID=<your-project-ref>
 - The client only ever holds the publishable (anon) key; privileged operations
   are gated by RLS policies in the database.
 
-## API / data access
+## *API / data access*
 
 The frontend talks to PostgREST (Supabase) over HTTPS. Main operations:
 
