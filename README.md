@@ -6,7 +6,7 @@ authority roles, GIS maps, analytics and notifications.
 
 ## Run it locally (2 commands)
 
-Requirements: Node.js 20+ (or Bun).
+Requirements: Node.js 20+ (or Bun).......
 
 ```bash
 npm install
